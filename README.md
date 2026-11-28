@@ -70,4 +70,10 @@ npm run build
 
 The smoke test covers chat routing, invoice grounding, document retrieval, and approval gating. The demo was exercised with 17 sample invoice files. Thirteen imported initially, one was recognized as a duplicate, and three were flagged for correction.
 
+GitHub Actions runs the smoke test and frontend build on pushes and pull requests. To run the same checks before pushing from a local clone, enable the tracked hook once:
+
+```powershell
+git config core.hooksPath .githooks
+```
+
 AiBO supports a single owner workspace. Invoice import expects the supported labelled invoice format. Scanned files without an extractable text layer require review. SMTP acceptance confirms submission to the mail server. Check the provider when delivery is uncertain.
