@@ -1,0 +1,11 @@
+.screen { min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; }
+.card { width: min(100%, 450px); padding: clamp(22px, 6vw, 36px); }
+.brand { display: flex; align-items: center; gap: 2px; color: var(--blue); font-size: 1.4rem; font-weight: 700; letter-spacing: -.035em; margin-bottom: 18px; }
+.card p { color: var(--muted); }
+.card form { display: grid; gap: 14px; margin-top: 22px; }
+.card label { display: grid; gap: 5px; font-weight: 600; }
+.card input { width: 100%; padding: 10px 12px; min-height: 44px; border: 1px solid #aebbc6; border-radius: 8px; color: var(--ink); }
+.card input:focus-visible, .switch a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.card button { min-height: 44px; }
+.switch a { color: var(--blue2); text-decoration: underline; font-weight: 700; }
+.switch { margin: 18px 0 0; }
